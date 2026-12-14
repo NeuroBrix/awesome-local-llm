@@ -87,6 +87,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/brontoguana/krasis?style=social" height="17" align="texttop"/> [krasis](https://github.com/brontoguana/krasis) - a Hybrid LLM runtime which focuses on efficient running of larger models on consumer grade VRAM limited hardware
 - <img src="https://img.shields.io/github/stars/intel/llm-scaler?style=social" height="17" align="texttop"/> [llm-scaler](https://github.com/intel/llm-scaler) - run LLMs on Intel Arc™ Pro B60 and B70 GPUs
 - <img src="https://img.shields.io/github/stars/nlzy/vllm-gfx906?style=social" height="17" align="texttop"/> [vllm-gfx906](https://github.com/nlzy/vllm-gfx906) - vLLM for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60
+- <img src="https://img.shields.io/github/stars/NeuroBrix/neurobrix?style=social" height="17" align="texttop"/> [NeuroBrix](https://github.com/NeuroBrix/neurobrix) - universal inference runtime that runs models from a single .nbx container, including layer streaming for models larger than VRAM
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -476,6 +477,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [Strix Halo AI Toolboxes](https://strix-halo-toolboxes.com/) - toolboxes for GenAI on AMD Ryzen AI MAX+: containerized environments for LLMs, Image Generation, and Fine-tuning
 - [Strix Halo Wiki](https://strixhalo.wiki/) - a website to gather important information and practical guides for systems powered by AMD Ryzen AI MAX and MAX+ processors
 - <img src="https://img.shields.io/github/stars/paudley/ai-notes?style=social" height="17" align="texttop"/> [ai-notes](https://github.com/paudley/ai-notes) - random AI notes for working with local models or playing around with random machine learning bits
+- <img src="https://img.shields.io/github/stars/vladt2024/neurobrix-rtx4070-benchmark?style=social" height="17" align="texttop"/> [neurobrix-rtx4070-benchmark](https://github.com/vladt2024/neurobrix-rtx4070-benchmark) - power and latency measurements of NeuroBrix on an RTX 4070 12 GB (unofficial, GPU-only power)
 
 [Back to Table of Contents](#table-of-contents)
 
